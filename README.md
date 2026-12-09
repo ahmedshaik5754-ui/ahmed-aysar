@@ -1,2 +1,3 @@
 # ahmed-aysar
 My first repository on GitHub
+I am an enthusiastic learner with a strong interest in financial markets, trading, artificial intelligence, and technology. I enjoy exploring new tools, learning new skills, and finding innovative ways to solve problems. I am particularly interested in combining AI with trading to build smarter and more useful tools. As a motivated beginner and aspiring project developer, I want to improve my technical knowledge, work on open-source projects, and create solutions that can benefit the trading community. I believe this subscription will help me learn faster, develop my ideas, and turn them into meaningful projects.
